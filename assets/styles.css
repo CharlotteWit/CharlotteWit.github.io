@@ -352,3 +352,75 @@ textarea { min-height: 150px; resize: vertical; }
 .download-card { display: flex; flex-direction: column; justify-content: space-between; gap: 18px; }
 .download-card .btn { align-self: flex-start; }
 .download-card h3 { font-size: 1.15rem; }
+
+/* ===== Refocus (Dec 2026): training, offers, track record ===== */
+a.badge-link { text-decoration: none; }
+a.badge-link:hover { background: #dcf7e0; }
+.offer-card { display: flex; flex-direction: column; gap: 4px; text-decoration: none; color: var(--text); transition: border-color .15s, box-shadow .15s; }
+.offer-card:hover { border-color: var(--blue); box-shadow: 0 4px 18px rgba(11,48,65,.08); color: var(--text); }
+.offer-card .more { margin-top: auto; padding-top: 10px; font-weight: 700; color: var(--blue); }
+.offer-card.highlight { border-top: 4px solid var(--green); }
+.offer-card .tag { align-self: flex-start; }
+.featured-training { display: flex; align-items: center; justify-content: space-between; gap: 32px; border-left: 4px solid var(--green); }
+.featured-training > div { max-width: 720px; }
+.date-list { list-style: none; padding: 0; margin: 0 0 12px; }
+.date-list li { padding: 4px 0 4px 22px; position: relative; font-weight: 600; }
+.date-list li::before { content: ""; position: absolute; left: 0; top: 11px; width: 10px; height: 10px; border-radius: 50%; border: 3px solid var(--green); }
+.price-line { margin: 0; }
+.price-line b { font-size: 1.4rem; color: var(--blue); }
+.price-line span { color: var(--muted); font-size: .92rem; }
+.after-cards { margin-top: 26px; }
+.stats-row { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.stats-row .stat:first-child { border-left: 0; }
+.projects-more { margin-top: 22px; }
+.projects-more summary { cursor: pointer; font-weight: 700; color: var(--blue); padding: 8px 0; list-style: none; display: inline-flex; align-items: center; gap: 8px; }
+.projects-more summary::-webkit-details-marker { display: none; }
+.projects-more summary::before { content: "▸"; transition: transform .15s; display: inline-block; }
+.projects-more[open] summary::before { transform: rotate(90deg); }
+.project-list { list-style: none; padding: 0; margin: 8px 0 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 32px; }
+.project-list li { padding: 12px 0; border-bottom: 1px solid var(--line); }
+.project-list li span { color: var(--muted); font-size: .92rem; }
+.fact-chips { list-style: none; padding: 0; margin: 22px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.fact-chips li { background: var(--tint); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; font-weight: 600; font-size: .92rem; }
+.fact-chips li span { font-weight: 400; color: var(--muted); }
+.page-hero .actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 26px; }
+.safety-card { margin-top: 22px; border-left: 4px solid var(--green); }
+.date-card .date-day { font-size: 1.2rem; font-weight: 800; color: var(--navy); margin-bottom: 2px; }
+.date-card .date-time { color: var(--muted); }
+.date-card .price-line { margin-bottom: 16px; }
+.full-note { font-weight: 700; color: #b3261e; margin: 0; }
+.booking-steps { grid-template-columns: repeat(3, 1fr); }
+.booking-steps li:nth-child(2) { --c: #2e8685; }
+.booking-steps li:nth-child(3) { --c: var(--blue); }
+.reserve { display: grid; grid-template-columns: 1fr 1.2fr; gap: 48px; }
+.date-pick { border: 1px solid #c3d0db; border-radius: 8px; padding: 12px 16px; margin: 0; background: var(--white); }
+.date-pick legend { font-weight: 600; font-size: .95rem; padding: 0 6px; }
+.radio { display: flex; gap: 10px; align-items: center; font-weight: 500; padding: 6px 0; margin: 0; }
+.radio.is-full { color: var(--muted); text-decoration: line-through; }
+.data-note { font-size: .9rem; color: var(--muted); margin: 0; }
+@media (max-width: 920px) {
+  .booking-steps { grid-template-columns: 1fr; }
+  .booking-steps li::after { display: none; }
+}
+@media (max-width: 760px) {
+  .featured-training { flex-direction: column; align-items: flex-start; }
+  .stats-row { grid-template-columns: 1fr; }
+  .stats-row .stat { border-left: 0; border-top: 1px solid var(--line); }
+  .stats-row .stat:first-child { border-top: 0; }
+  .project-list, .reserve { grid-template-columns: 1fr; }
+  .page-hero .actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .page-hero .actions .btn { text-align: center; padding: 11px 8px; font-size: .95rem; }
+}
+
+/* Training topics */
+.topic-card { display: flex; align-items: flex-start; gap: 14px; }
+.topic-card h3 { margin: 4px 0 0; font-size: 1.05rem; line-height: 1.35; }
+.topic-num {
+  flex: none; width: 34px; height: 34px; border-radius: 50%; border: 3px solid var(--green);
+  display: grid; place-items: center; font-weight: 800; color: var(--navy); background: var(--white);
+}
+.topics .topic-card:nth-child(2) .topic-num { border-color: #3aad6f; }
+.topics .topic-card:nth-child(3) .topic-num { border-color: #34998a; }
+.topics .topic-card:nth-child(4) .topic-num { border-color: #2e8685; }
+.topics .topic-card:nth-child(5) .topic-num { border-color: #28728f; }
+.topics .topic-card:nth-child(6) .topic-num { border-color: var(--blue); }
