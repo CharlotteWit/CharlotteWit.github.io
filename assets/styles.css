@@ -435,3 +435,14 @@ a.badge-link:hover { background: #dcf7e0; }
 .legal-body h3 { font-size: 1rem; margin: 1.2em 0 .4em; }
 .model-form { background: var(--tint); border-radius: 8px; padding: 12px 14px; line-height: 1.8; }
 .li-price { font-weight: 700; color: var(--blue); margin-left: 6px; }
+
+/* Proposal support: short list + long list */
+.support-grid { display: grid; grid-template-columns: 1fr 2fr; gap: 22px; }
+.two-col { columns: 2; column-gap: 32px; }
+.two-col li { break-inside: avoid; }
+@media (max-width: 920px) {
+  .support-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 760px) {
+  .two-col { columns: 1; }
+}
