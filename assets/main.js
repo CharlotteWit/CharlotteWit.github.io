@@ -186,6 +186,7 @@ var WEB3FORMS_ACCESS_KEY = "8f35dcb2-6664-4f77-8c92-a34f6c67182f";
         email: data.get("email"),
         organisation: data.get("organisation") || "",
         reservation_confirmed: "yes (seat confirmed on payment of the invoice)",
+        early_start_request: data.get("early_start") ? "YES: expressly requested start within the 14-day withdrawal period and confirmed loss of withdrawal right on full performance (" + new Date().toISOString() + ")" : "not given",
         updates_opt_in: data.get("updates_opt_in") ? "YES: wants information about new trainings" : "no",
         language: lang
       })
@@ -204,4 +205,16 @@ var WEB3FORMS_ACCESS_KEY = "8f35dcb2-6664-4f77-8c92-a34f6c67182f";
       })
       .finally(function () { button.disabled = false; });
   });
+})();
+
+// Open an expandable section when a link points to it (e.g. the right of withdrawal).
+(function () {
+  function openId(id) {
+    var d = document.getElementById(id);
+    if (d && d.tagName === "DETAILS") d.open = true;
+  }
+  document.querySelectorAll("[data-open]").forEach(function (a) {
+    a.addEventListener("click", function () { openId(a.getAttribute("data-open")); });
+  });
+  if (location.hash) openId(location.hash.slice(1));
 })();

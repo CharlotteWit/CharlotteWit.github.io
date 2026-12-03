@@ -8,7 +8,7 @@
   <link rel="icon" type="image/png" href="assets/logo-icon.png">
   <link rel="alternate" hreflang="en" href="training.html">
   <link rel="alternate" hreflang="de" href="de/training.html">
-  <link rel="stylesheet" href="assets/styles.css?v=11">
+  <link rel="stylesheet" href="assets/styles.css?v=12">
 </head>
 <body>
 
@@ -162,6 +162,30 @@
         <li><strong>Get your link</strong><span>Once your payment has arrived, I send you the booking confirmation and the link to join.</span></li>
       </ol>
       <p class="terms"><b>Plans changed?</b> You can cancel free of charge up to 2 days before the training. If you have already paid, you get your money back in full.</p>
+      <details class="legal-more" id="withdrawal">
+        <summary>Right of withdrawal for private participants</summary>
+        <div class="legal-body">
+          <p><i>This applies if you book as a consumer (a private individual, § 13 BGB). It does not apply to bookings by companies, universities or other organisations (§ 14 BGB). My free cancellation (see below) applies to everyone.</i></p>
+          <h3>Right of withdrawal</h3>
+          <p>You have the right to withdraw from this contract within 14 days without giving any reason. The withdrawal period is 14 days from the day the contract is concluded.</p>
+          <p>To exercise your right of withdrawal, you must inform me (Dr. Charlotte B. Wit, Wit Science Consulting, <a href="mailto:wit-scienceconsulting@outlook.com">wit-scienceconsulting@outlook.com</a>, postal address: see <a href="impressum.html">Impressum</a>) of your decision to withdraw from this contract by a clear statement, for example in an email. You may use the model withdrawal form below, but it is not obligatory. To meet the withdrawal deadline, it is sufficient to send your notice before the withdrawal period has expired.</p>
+          <h3>Consequences of withdrawal</h3>
+          <p>If you withdraw from this contract, I will refund all payments I have received from you without undue delay and at the latest within 14 days from the day I receive your notice of withdrawal. I will use the same means of payment you used, unless we expressly agree otherwise. You will not be charged any fees for this refund.</p>
+          <p>If you requested that the training start during the withdrawal period (by ticking the box in the reservation form), you are obliged to pay an appropriate amount, which corresponds to the proportion of the training already provided at the moment you inform me of your withdrawal, compared with the full scope of the training.</p>
+          <h3>Early start and end of the right of withdrawal</h3>
+          <p>Your right of withdrawal expires once the training has been fully provided, if you have expressly agreed that the training may start before the end of the withdrawal period and have confirmed that you know you lose your right of withdrawal once the training has been fully provided.</p>
+          <h3>Free cancellation (in addition to the above)</h3>
+          <p>Regardless of the statutory right of withdrawal, you can cancel free of charge up to 2 days before the training. If you have already paid, you get your money back in full.</p>
+          <h3>Model withdrawal form</h3>
+          <p><i>(Complete and return this form only if you wish to withdraw from the contract.)</i></p>
+          <p class="model-form">To: Dr. Charlotte B. Wit, Wit Science Consulting, wit-scienceconsulting@outlook.com (postal address: see <a href="impressum.html">Impressum</a>)<br>
+          I hereby give notice that I withdraw from my contract for the following service: training “Using AI for Horizon Europe proposals” on [date]<br>
+          Booked on: …<br>
+          Name: …<br>
+          Address: …<br>
+          Date: …</p>
+        </div>
+      </details>
     </div>
   </section>
 
@@ -185,7 +209,8 @@
         <div><label for="r-email">Email *</label><input type="email" id="r-email" name="email" required autocomplete="email"></div>
         <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
         <label class="check"><input type="checkbox" name="confirm_reservation" required> <span>Yes, I'd like to reserve a seat for the date I've chosen. I understand that my seat is confirmed once the invoice has been paid, and that only participants with a paid invoice receive the link to join. *</span></label>
-        <p class="data-note">Your details are used only for this training and never for any other purpose. More in the <a href="datenschutz.html">Privacy Policy</a>.</p>
+        <label class="check"><input type="checkbox" name="early_start" required> <span>I expressly request that the training may take place before the end of the 14-day withdrawal period. I know that, as a private participant, I lose my right of withdrawal once the training has been fully provided. (Free cancellation up to 2 days before the training still applies.) *</span></label>
+        <p class="data-note">Your details are used only for this training and never for any other purpose. More in the <a href="datenschutz.html">Privacy Policy</a>. Booking as a private individual? See the <a href="#withdrawal" data-open="withdrawal">right of withdrawal</a>.</p>
         <label class="check"><input type="checkbox" name="updates_opt_in"> <span>Optional: keep me informed about new trainings. You can unsubscribe at any time.</span></label>
         <div><button class="btn" type="submit">Reserve my seat</button></div>
         <p class="form-status" role="status" aria-live="polite"></p>
@@ -202,6 +227,6 @@
   </div>
 </footer>
 
-<script src="assets/main.js?v=5"></script>
+<script src="assets/main.js?v=7"></script>
 </body>
 </html>
